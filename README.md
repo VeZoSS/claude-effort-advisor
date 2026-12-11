@@ -40,9 +40,9 @@ You need a Claude Code version with mods (plugins that run inside Claude Code). 
 
 | Where | How |
 | --- | --- |
-| A terminal session | Type `/plugin install effort-advisor --marketplace rozhrr2/claude-effort-advisor`, answer `y`, then pick a scope (user scope covers every project) |
-| A shell | `claude plugin install effort-advisor --marketplace rozhrr2/claude-effort-advisor` |
-| The desktop app | Click **+** next to the prompt box, choose **Plugins**, then **Add marketplace** with `rozhrr2/claude-effort-advisor`, then **Add plugin** |
+| A terminal session | Type `/plugin install effort-advisor --marketplace VeZoSS/claude-effort-advisor`, answer `y`, then pick a scope (user scope covers every project) |
+| A shell | `claude plugin install effort-advisor --marketplace VeZoSS/claude-effort-advisor` |
+| The desktop app | Click **+** next to the prompt box, choose **Plugins**, then **Add marketplace** with `VeZoSS/claude-effort-advisor`, then **Add plugin** |
 
 The install screen shows six settings. The defaults are fine.
 
@@ -74,7 +74,7 @@ The commands appear in the transcript like ones you typed. Nothing is written to
 You can try the same classifier from a shell, without installing the plugin. Clone the repo first; this needs Node.js 22 or later:
 
 ```bash
-git clone https://github.com/rozhrr2/claude-effort-advisor.git && cd claude-effort-advisor
+git clone https://github.com/VeZoSS/claude-effort-advisor.git && cd claude-effort-advisor
 ```
 
 Pass a prompt, and use `--on` for the level you are on:
@@ -226,7 +226,7 @@ The six settings appear in `/config` after install:
 For deeper tuning, clone the repo, install from the clone, and edit [`config.mjs`](config.mjs): uncomment a line and change it. Values in that file win over the settings rows.
 
 ```bash
-git clone https://github.com/rozhrr2/claude-effort-advisor.git
+git clone https://github.com/VeZoSS/claude-effort-advisor.git
 ```
 
 ```bash
